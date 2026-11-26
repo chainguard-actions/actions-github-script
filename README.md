@@ -9,6 +9,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | Version | Tag | Upstream commit | Hardening report |
 |---------|-----|-----------------|------------------|
 | v3.2.0 | [`v3.2.0`](https://github.com/chainguard-actions/actions-github-script/tree/v3.2.0) | [`ffc2c79`](https://github.com/actions/github-script/commit/ffc2c79a5b2490bd33e0a41c1de74b877714d736) | — |
+| v5.2.0 | [`v5.2.0`](https://github.com/chainguard-actions/actions-github-script/tree/v5.2.0) | [`211cb3f`](https://github.com/actions/github-script/commit/211cb3fefb35a799baa5156f9321bb774fe56294) | [`HARDENING.md`](https://github.com/chainguard-actions/actions-github-script/blob/v5.2.0/HARDENING.md) |
 | v6.4.1 | [`v6.4.1`](https://github.com/chainguard-actions/actions-github-script/tree/v6.4.1) | [`d7906e4`](https://github.com/actions/github-script/commit/d7906e4ad0b1822421a7e6a35d5ca353c962f410) | — |
 | v7.0.0 | [`v7.0.0`](https://github.com/chainguard-actions/actions-github-script/tree/v7.0.0) | [`e69ef54`](https://github.com/actions/github-script/commit/e69ef5462fd455e02edcaf4dd7708eda96b9eda0) | — |
 | v7.0.1 | [`v7.0.1`](https://github.com/chainguard-actions/actions-github-script/tree/v7.0.1) | [`60a0d83`](https://github.com/actions/github-script/commit/60a0d83039c74a4aee543508d2ffcb1c3799cdea) | — |
